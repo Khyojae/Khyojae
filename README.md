@@ -15,7 +15,7 @@
 - batch_size=100을 설정했는데도 INSERT가 10,000번 발생하는 원인을 추적. IDENTITY 전략에서는 배치 INSERT가 동작하지 않는 것을 확인하고, SEQUENCE 전략으로 변경해 키 조회를 200회로 줄이고 배치 처리 적용
 - 컨테이너 CPU 상한을 걸면 색인이 빨라질 것이라는 가설을 직접 비교해 반증. 상한을 걸었을 때 문서당 색인 시간이 521ms에서 611ms로 17% 늘어난 것을 확인하고, 상한은 속도가 아닌 다른 컨테이너 보호 목적으로만 유지
 
-2. **[shadowfit](https://github.com/Shadowfit/backend)**(2026.03 ~2026.12) 
+2. **[shadowfit](https://github.com/Shadowfit/backend)**(2026.03 ~2026.11) 
 ![System Architecture](./picture/shadowfit.jpg)
 - 개요: AI를 활용해 개인의 운동을 분석하고 관리하는 맞춤형 피트니스 앱
 - <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=OpenJDK&logoColor=white"> <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
